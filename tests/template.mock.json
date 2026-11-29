@@ -1,0 +1,15 @@
+{
+  "url": "http://127.0.0.1:8899/cgi-bin/deal?from=act&t={{TS}}",
+  "method": "POST",
+  "headers": {
+    "Content-Type": "application/x-www-form-urlencoded",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0 Safari/537.36",
+    "Referer": "https://buy.cloud.tencent.com/act/pro/mock",
+    "Cookie": "uin=o0000000000; skey=@mock"
+  },
+  "body": "goodsId=1234&count=1&nonce={{NONCE}}&ts={{TS}}",
+  "success_json_key": "code",
+  "success_json_value": 0,
+  "success_contains": "",
+  "fail_keywords": ["已售罄", "soldOut"]
+}

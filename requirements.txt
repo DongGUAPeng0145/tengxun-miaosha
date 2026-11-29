@@ -1,0 +1,4 @@
+requests>=2.28
+PyYAML>=6.0
+# 只有 web 模式的 capture 子命令需要（浏览器抓包）
+# playwright>=1.40

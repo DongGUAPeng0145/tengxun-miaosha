@@ -1,0 +1,35 @@
+# 离线自测配置：指向本地 mock 服务，不需要真实密钥
+mode: api
+log_file: ""
+
+cred:
+  secret_id: "AKIDmockmockmockmockmockmock"
+  secret_key: "mockSecretKey0123456789abcdefghij"
+
+api:
+  endpoint: "127.0.0.1:8899"
+  scheme: "http"
+
+target:
+  product: cvm
+  region: ap-guangzhou
+  instance_type: S5.MEDIUM4
+  image_id: img-mock1234
+  period_months: 12
+
+timing:
+  start_at: "{{SOON}}"      # 由测试脚本替换
+  lead_ms: 0
+  window_sec: 8
+  calibrate: false
+
+shot:
+  threads: 6
+  min_interval_ms: 20
+  max_attempts: 0
+
+web:
+  template_path: tests/template.mock.json
+
+notify:
+  webhook: ""
