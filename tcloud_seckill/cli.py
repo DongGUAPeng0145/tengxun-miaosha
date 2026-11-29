@@ -534,7 +534,7 @@ def cmd_web_check(args: argparse.Namespace) -> int:
 # --------------------------------------------------------------------------
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        prog="tcloud-seckill",
+        prog="腾讯云秒杀抢购助手",
         description="腾讯云限时秒杀抢购工具（API 直连 / 浏览器请求回放 双模式）",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""\

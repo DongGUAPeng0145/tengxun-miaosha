@@ -1,4 +1,6 @@
-# 腾讯云限时秒杀云服务器 · 抢购脚本
+# 腾讯云秒杀抢购助手
+
+> 项目名：**腾讯云秒杀抢购助手** · 仓库 `tengxun-miaosha`（GitHub 仓库名只允许 ASCII，故用「腾讯秒杀」的拼音，中文名以此为准）
 
 一套可实际运行、可离线自测的腾讯云秒杀抢购工具。两条链路，覆盖两种真实场景：
 
@@ -30,7 +32,7 @@
 ## 1. 安装
 
 ```bash
-cd tcloud-seckill
+cd tengxun-miaosha
 python3 -m pip install -r requirements.txt     # requests + pyyaml（playwright 可选）
 
 # 只有 web 模式的 capture 子命令才需要：
@@ -263,7 +265,7 @@ offset=-0.3ms  rtt=34.6ms  jitter=1.5ms  ±17.3ms  via=ntp
 ## 7. 目录
 
 ```
-tcloud-seckill/
+tengxun-miaosha/
 ├── tcloud_seckill/
 │   ├── signer.py     TC3-HMAC-SHA256 签名（自实现，不依赖腾讯云 SDK）
 │   ├── api.py        API v3 客户端 + 并发发炮引擎 Volley + 错误码分类
